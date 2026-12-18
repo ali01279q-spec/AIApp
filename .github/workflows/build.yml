@@ -30,7 +30,7 @@ jobs:
 
       - name: Write clean project
         run: |
-          mkdir -p app/src/com/ai/chatassistant
+          mkdir -p app/src/main/java/com/ai/chatassistant
 
           cat > settings.gradle << 'EOF'
           pluginManagement {
@@ -127,8 +127,6 @@ jobs:
               </application>
           </manifest>
           EOF
-
-          mkdir -p app/src/main/java/com/ai/chatassistant
 
           cat > app/src/main/java/com/ai/chatassistant/MainActivity.java << 'EOF'
           package com.ai.chatassistant;
